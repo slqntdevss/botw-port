@@ -1,0 +1,4 @@
+[Definition]
+titleids = 00050000101C9300,00050000101C9400,00050000101C9500
+name = Easter Eggs
+fspriority = 0

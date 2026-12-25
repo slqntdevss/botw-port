@@ -1,0 +1,16 @@
+project_name="Breath of the Wild"
+output_dir="export/botw-v208"
+target_prefix="botw"
+[system]
+platform="WiiU"
+overlay_arena=true
+[target]
+product_code="WUP-P-ALZE"
+title_id="00050000101C9400"
+title_version=208
+sha256="ba58da5b95ce929e005d058ceb08b9b2788d1ab2bbc8a6c189bbadca0bb34d30"
+entry_point=0x03C70404
+name="The Legend of Zelda: Breath of the Wild (USA v208)"
+[hle_hooks]
+"04215480"="Yaz0Decode"
+"04215778"="Yaz0StreamDecode"
